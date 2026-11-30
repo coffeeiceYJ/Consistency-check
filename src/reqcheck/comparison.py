@@ -9,11 +9,20 @@ def table_cell(value):
 
 def comparison_markdown(report):
     artifacts = {a['id']: a for a in report['inputs']}
+    checkpoints = {c['id']: c for c in report.get('checkpoints', [])}
     history = {}
     for result in report.get('passes', []):
-        for row in result['assessments']:
+        for row in result.get('assessments', []):
             history.setdefault(row['requirement_id'], []).append((result['stage'], row))
-    failures = [d for d in report.get('diagnostics', []) if d['code'] == 'model_call_failed']
+        # Task-based passes store checkpoint results instead of old assessments.
+        # Project them for display only; keep the saved model verdicts unchanged.
+        for row in result.get('results', []):
+            point = checkpoints.get(row.get('check_id'), {})
+            rid = point.get('requirement_id')
+            if rid:
+                stage = result['stage']+' ['+row['check_id']+']'
+                history.setdefault(rid, []).append((stage, row))
+    failures = report.get('execution_failures', [d for d in report.get('diagnostics', []) if d['code'] == 'model_call_failed'])
     initial_conflicts = sorted({rid for rid, rows in history.items()
                                 if any(r['consistency'] == '存在冲突' for stage, r in rows)})
     p = report['provenance']

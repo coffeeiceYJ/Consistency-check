@@ -80,8 +80,18 @@ def parse_task_result(response, checkpoints, requirements, models):
             if not isinstance(ids,list) or not all(isinstance(m,str) and m in mids for m in ids): raise ValueError('Invalid result model IDs')
             if type(row.get('needs_context',False)) is not bool: raise ValueError('Invalid context request')
             ev=hydrate_evidence(row.get('evidence',[]),artifacts)
-            if row['coverage']!='不适用' and not any(e['artifact_id'] in mids for e in ev): raise ValueError('Missing model evidence')
-            value={**deepcopy(row),'evidence':p['evidence']+ev}
+            absent=row['coverage']=='未发现覆盖'
+            if absent and row['consistency']!='无法判断':
+                raise ValueError('Uncovered checkpoint cannot assert consistency or conflict')
+            model_evidence=any(e['artifact_id'] in mids for e in ev)
+            if row['coverage']!='不适用' and not absent and not model_evidence:
+                raise ValueError('Missing model evidence')
+            if absent and not model_evidence and ids:
+                raise ValueError('Unlocated absence must not claim model evidence IDs')
+            value={**deepcopy(row),'evidence':p['evidence']+ev,
+                   'searched_model_ids':sorted(mids),
+                   'search_scope':[{'model_id':m.id,'file':m.file,'start_line':m.start_line,'end_line':m.end_line} for m in models],
+                   'evidence_basis':'source_location' if model_evidence else 'searched_scope' if absent else 'out_of_scope'}
             if cid in seen:
                 previous=next(r for r in results if r['check_id']==cid)
                 if any(previous[k]!=value[k] for k in ('coverage','consistency')):

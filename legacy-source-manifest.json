@@ -1,0 +1,238 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "685e7d169e5d836fd5a67df4a89e20a222e68227e8394f470dd33370e088110e"
+  },
+  {
+    "path": "bridge/LissaBridge.java",
+    "sha256": "d4112323adcbf2f135f73734f426d65e73f8cf713fdaec07aba13dd1d15226c7"
+  },
+  {
+    "path": "bridge/LissaClassifierBridge.java",
+    "sha256": "a0bb4ae69f6ea2637e6362ed895a55bdc550b6b44b63965b69ba2dbfce3edfc6"
+  },
+  {
+    "path": "docs/ARCHITECTURE.md",
+    "sha256": "45c25cd0ad2b56019715f7575af1c89e0c9914df37b37a523e451c8c8eedc69c"
+  },
+  {
+    "path": "docs/OUTPUT-DESIGN.md",
+    "sha256": "ed66398019450bad248b95fd2c2b69cfb6b1c8157c8cd1ad241fee3c08315688"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-11-24-explicit-results.md",
+    "sha256": "d654b6153afd37e1a00473b6301601f5d4bf2b5f1ce00ba7a89a0e57b75fd50b"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-11-24-modeling-guidance.md",
+    "sha256": "b42773e85c6d0a85c8718caab8cb6f64a734bdac316d68a0609f7ac83f09e2ed"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-11-24-review-integrity.md",
+    "sha256": "94937a629baa58e990895b0e0ea18d18f53a4de4b125ee4ead7c2501bb05e72c"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-11-24-source-publication.md",
+    "sha256": "f520937761559d1fc61bdf70eb4f8adf1b42f119c556be5ddc12550723d900c5"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-11-24-task-architecture.md",
+    "sha256": "730e8527766e53dc3ec03f6f37a366f2445bac292375110dcd36959d14016b78"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-11-24-three-view-demo.md",
+    "sha256": "d6c3bff45af03ed7e3194c4713f29dd211ab58fdb9e146934ab2ae8f3b7d460f"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-11-25-concise-course-guidance.md",
+    "sha256": "e3048f30c0f0ebde39cd96ca9bcbd64f19ff43aa0194c67843b2a4633b9d987d"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-11-25-large-case.md",
+    "sha256": "304ce73dd11d8ce8b2ec567f2c6fd36a3fe79fd56b33471dbca4217082f44d6a"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-11-25-result-validation-fixes.md",
+    "sha256": "1e82e947c568614033d170888730e7e50d6ea51c38b118cd754d2a474f4d806a"
+  },
+  {
+    "path": "docs/THEORY-PROMPTS.md",
+    "sha256": "7065634aa5ae5427ceebc2996e0dc7a35a64655cc4d6f9187592f6b2e8813b23"
+  },
+  {
+    "path": "docs/theory-sources-20261125.json",
+    "sha256": "7eba69303120a94fd16268932eb6423fd1a94b482e5f3e52f2eebf883ff97b6e"
+  },
+  {
+    "path": "docs/VALIDATION-20261124.md",
+    "sha256": "81cbc1b06a92358ef884d867be45e8ee6cdf6ca363112d365a84c05174699747"
+  },
+  {
+    "path": "docs/VALIDATION-FIXES-20261125.md",
+    "sha256": "f7e4503049b83d6071a035a6b4056b3a0a434962a3a96aff50d824469ef0f436"
+  },
+  {
+    "path": "INTERFACES.md",
+    "sha256": "de1674a28faf0a275b86a91a98867a0c6a765f8414bdcb6dee76a9ff65c0f000"
+  },
+  {
+    "path": "pyproject.toml",
+    "sha256": "255d5181542d235d16e2388faddac6c34349fee2634700b30339d5e7ef04c2dd"
+  },
+  {
+    "path": "README.md",
+    "sha256": "746f1dd460143aba76aa6b30fc9d32a636da4d9f6ad53a9c7549873965fe8872"
+  },
+  {
+    "path": "scripts/build_lissa.ps1",
+    "sha256": "8aed4937fc8e77eda747897fdfc841184100ec4ce2fe3cedcf9ad6e31063cebc"
+  },
+  {
+    "path": "scripts/check.ps1",
+    "sha256": "a856f3d937b4764845bec6f889c134b4378f4b4e669be41fc21283a350f23687"
+  },
+  {
+    "path": "scripts/check_live.ps1",
+    "sha256": "a001878b8593b9ed6c74fb108ef622f2a4683df1a322832c80431e9d4d7047f2"
+  },
+  {
+    "path": "scripts/compare_task_runs.py",
+    "sha256": "6a1084ea4d662f216d307354be717db589853f7cc7c615cef5b86e9abb2797bb"
+  },
+  {
+    "path": "scripts/export_comparison.py",
+    "sha256": "660d5e3e16a76b505d5b8603df7db0754dbc80a74d5a949c3eec7b04e3558250"
+  },
+  {
+    "path": "scripts/java21.ps1",
+    "sha256": "bf4aa9b0f403e33a229c323101e31acbf40e9de030af47bbfa877c0cb6e8ce4e"
+  },
+  {
+    "path": "scripts/probe_mcet.py",
+    "sha256": "dbe2aac48fdcbe205c8e12cb3dc82a4d939f45382553a3b5089ee56856254954"
+  },
+  {
+    "path": "scripts/run_demo.py",
+    "sha256": "ebaf574f9e1e1a0b9e228e6e409054e81eed72c34b15b17a4a85bcb935372819"
+  },
+  {
+    "path": "scripts/run_lissa_offline.ps1",
+    "sha256": "038d01007ba93248150fc2c97a79b3f30f88600d24bec9bc31707e2cc3baec55"
+  },
+  {
+    "path": "scripts/run_mcet.py",
+    "sha256": "4fdeb8c3555cce61370a534910864e82b6676eabde44671a142167eae7c6909d"
+  },
+  {
+    "path": "scripts/setup_lissa.py",
+    "sha256": "155cbad4f71a8074f0d40a1185052f345210501bbb30f7cc55599e9418e2e8d9"
+  },
+  {
+    "path": "scripts/validate_train_case.py",
+    "sha256": "497fdb944861f96c6cdc44056c033fda1e55d58c7629c72732aa661054b54be3"
+  },
+  {
+    "path": "src/reqcheck/__init__.py",
+    "sha256": "a57aa456271a6a115fd61cb55fde832bca3da44b71007d6ad48926ebf77e62e4"
+  },
+  {
+    "path": "src/reqcheck/__main__.py",
+    "sha256": "f35124e530c67e144b61bdfca212301084982fc1408a2315f382617faa6e920f"
+  },
+  {
+    "path": "src/reqcheck/activity.py",
+    "sha256": "d5bb01ef9eede10cbfa589e53bb8ea01c54a88995e9c42282f1ec096e7e3a5a2"
+  },
+  {
+    "path": "src/reqcheck/applicability.py",
+    "sha256": "4db8d7d7232880705126bc9dfba45dc07e804da18031da2aa8e14a69dcc61efa"
+  },
+  {
+    "path": "src/reqcheck/cli.py",
+    "sha256": "328d435503946d652d2d97ff2ea11d50483007892835928a268ce7821b0018b3"
+  },
+  {
+    "path": "src/reqcheck/comparison.py",
+    "sha256": "b6f180d40178ba6a0458c4594cac859e05f9d6091d219056623a4d524f672fdd"
+  },
+  {
+    "path": "src/reqcheck/contracts.py",
+    "sha256": "aede2ec834e0749cf5754335fcb1db99b86f9cccfff1e97ede556ddcbe0b3a93"
+  },
+  {
+    "path": "src/reqcheck/inputs.py",
+    "sha256": "c982f9a7ca71ca44404ef1e0f344035dc8799347eeb8c42c697ccd33061f5906"
+  },
+  {
+    "path": "src/reqcheck/issue_reporting.py",
+    "sha256": "e28e6421b9c435ecca3cbf7e544a65c5f0011080102c6c54dc8fd3199b1791cb"
+  },
+  {
+    "path": "src/reqcheck/issues.py",
+    "sha256": "72d0428a77ac559df1ff4ab44d56685f3c237eafcaa5ac38ab093be7e88aa616"
+  },
+  {
+    "path": "src/reqcheck/model_client.py",
+    "sha256": "96b4edf55b57b0ebb16101738e6cd0a144bceec845875268d7e09f8030f5d9f5"
+  },
+  {
+    "path": "src/reqcheck/model_context.py",
+    "sha256": "cca0b2974efc64e6be19df9ec7d840e67e9bd447382e7ed524437bdb661bbde1"
+  },
+  {
+    "path": "src/reqcheck/pipeline.py",
+    "sha256": "b90a1059247ac05f6bb4e858f228deec7042347dc689998c9590b88b8276670e"
+  },
+  {
+    "path": "src/reqcheck/planning.py",
+    "sha256": "da84bbeaeaa5428dccbb157436fc2d18e18a6af38865e861e2ef2bcca8578648"
+  },
+  {
+    "path": "src/reqcheck/prompt_profiles.py",
+    "sha256": "31dd526dff886b6e19d9f639b52a726c4a103c4f7e96854ca04ac647e23644ca"
+  },
+  {
+    "path": "src/reqcheck/prompts.py",
+    "sha256": "531d491d471e6ca7fc8688a619f21dd5509702e9936b0bb595427f1bdb553156"
+  },
+  {
+    "path": "src/reqcheck/relation_classifier.py",
+    "sha256": "77683d5fc7961352f6ba380e34e6e8cecc4c2907e54777d9a06874aeaa3e846b"
+  },
+  {
+    "path": "src/reqcheck/reporting.py",
+    "sha256": "ad294d90405e5133ccecb4497fbea489fb320d0ddc9768eaf367bcd84d7d8a2a"
+  },
+  {
+    "path": "src/reqcheck/retrieval.py",
+    "sha256": "ed56c31d9c3a601b8480f97996f344b9cbf772a4b9e3a893278517c747660132"
+  },
+  {
+    "path": "src/reqcheck/scoped_pipeline.py",
+    "sha256": "e5c6c2e3ac5954dcc900f6a8016755ea686364ef87dd4717a4b5379a1e25ba22"
+  },
+  {
+    "path": "src/reqcheck/scoping.py",
+    "sha256": "8ba96441a3ef1929ee1d65fe3d27917d6bb023fbebd087fa4ae5c20364723153"
+  },
+  {
+    "path": "src/reqcheck/stage_runner.py",
+    "sha256": "9c7179be922dc73fc5d2acc7510ac4e0aa48f8fe30c886f46d00d935daa165f2"
+  },
+  {
+    "path": "src/reqcheck/task_data.py",
+    "sha256": "77982a3dfcf3c53f8ffa70cb64b7dd9d85cc1eac0d28c82e8d37405f5188197a"
+  },
+  {
+    "path": "src/reqcheck/task_pipeline.py",
+    "sha256": "77c95fd3f535b31ba3520579a71ea13fc2885e5d83066ac3a4fb1f774d17af7e"
+  },
+  {
+    "path": "src/reqcheck/task_prompts.py",
+    "sha256": "720744014603cfbc823741b0988048131ad5b4355238dbf141c0882f3a9a8788"
+  },
+  {
+    "path": "THIRD_PARTY.md",
+    "sha256": "74bff294d7e588c96f3007262b78c65fa7bbd12f8395a16bc15676b11bc20b7f"
+  }
+]

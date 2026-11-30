@@ -61,7 +61,10 @@ def issue_markdown(report):
                 lines += ['**反例路径／条件：** '+text(' → '.join(issue['path'])), '']
             lines += ['**修改建议：** '+text(issue['recommendation']), '', '**原文证据：**', '']
             for e in issue['evidence']:
-                lines += [f"- {text(e['artifact_id'])}：{text(e['source']['file'])}，第 {e['start_line']}–{e['end_line']} 行。"]
+                # Resolution citations may carry only validated ID/lines/quote.
+                # Recover display provenance from actual input metadata.
+                source=e.get('source') or inputs.get(e['artifact_id'],{}).get('source',{})
+                lines += [f"- {text(e['artifact_id'])}：{text(source.get('file',''))}，第 {e['start_line']}–{e['end_line']} 行。"]
                 lines += ['  > '+text(line) for line in e['quote'].splitlines()]
             lines += ['']
     if report.get('quality_notes'):

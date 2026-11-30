@@ -66,12 +66,19 @@ def resolve_findings(response, findings, requirements, models):
             if (not target or target['id']==fid or target['model_id']!=item['model_id'] or target['type']!=item['type']
                 or not target_decision or target_decision['action']!='keep'):
                 item['status']='待复核';output.append(item);errors.append({'finding_id':fid,'reason':'Merge has no independently retained target'});continue
-            # Target must be backed by all requirement/checkpoint sources before merging.
-            cited={e['artifact_id'] for e in target['evidence']+target_decision['evidence']}
-            if not set(item['requirement_ids']).issubset(cited):
-                item['status']='待复核';output.append(item);errors.append({'finding_id':fid,'reason':'Merge target loses requirement basis'});continue
+            # A legitimate duplicate can originate from a different requirement.
+            # Validate the union that will be retained, not only the old target.
+            try:
+                union=hydrate_evidence(target['evidence']+target_decision['evidence']+item['evidence']+d['evidence'],requirements+models)
+                required=set(target['requirement_ids']+item['requirement_ids'])|{item['model_id']}
+                if not required.issubset({e['artifact_id'] for e in union}):
+                    raise ValueError('Merged finding lacks source evidence')
+            except (ValueError,TypeError) as exc:
+                item['status']='待复核';output.append(item);errors.append({'finding_id':fid,'reason':str(exc)});continue
         if d['action'] in ('merge','false_positive'): actions.append({'finding_id':fid,**d});continue
         item['status']='模型复核完成' if d['action']=='keep' else '待复核'
+        for e in d['evidence']:
+            if e not in item['evidence']:item['evidence'].append(e)
         item['resolution']=d;output.append(item)
     for action in actions:
         if action['action']=='merge':
@@ -80,9 +87,11 @@ def resolve_findings(response, findings, requirements, models):
             target['merged_ids']=sorted(set(target.get('merged_ids',[])+[original['id']]))
             for field in ('check_ids','requirement_ids'):
                 target[field]=sorted(set(target[field]+original[field]))
+            for field in ('searched_model_ids','observed_calls'):
+                target[field]=sorted(set(target.get(field,[])+original.get(field,[])))
             if original.get('expected') and original['expected']!=target.get('expected'):
                 target['expected']=target.get('expected','')+'；'+original['expected']
-            for e in original['evidence']:
+            for e in original['evidence']+action['evidence']:
                 if e not in target['evidence']: target['evidence'].append(e)
     return {'issues':output,'actions':actions,'errors':errors}
 

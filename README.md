@@ -79,14 +79,14 @@ LiSSA复用范围现在包括原始CosineSimilarity和SimpleClassifier，分别�
 
 活动图主检查另携带程序生成的顺序/if-else完整路径，确保分支前共同动作不会被忽略；不支持的语法明确记录，保留原图，不宣称完整解析。直接路径不输出虚构的全关联；report.json中evidence_links表示实际引用的模型证据，check_scope表示提供范围。
 
-使用自己的材料比较两条路线时，每次付费运行使用新的输出目录：
+本地完整案例在test-cases/train-task-multiscene（测试材料不在源码发布白名单）。运行并比较两种路由：
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts/check_live.ps1 -InputManifest C:/my-input/job.json -OutputDirectory outputs/classified-run -Routing classified -NoCache
-powershell -ExecutionPolicy Bypass -File scripts/check_live.ps1 -InputManifest C:/my-input/job.json -OutputDirectory outputs/all-run -Routing all -NoCache
+powershell -ExecutionPolicy Bypass -File scripts/check_live.ps1 -InputManifest test-cases/train-task-multiscene/case.json -OutputDirectory outputs/my-classified -Routing classified -NoCache
+# 若需要冷启动对照，改用 -Routing all 和另一个输出目录；会再次调用付费模型。
 ```
 
-比较时保持输入与模型配置相同，把全部阶段计入成本。本地演示用例及开发用比较脚本不随本次源码发布。
+开发环境可运行 `python scripts/compare_task_runs.py --input test-cases/train-task-multiscene/case.json`；该脚本执行两种冷启动路由，将人工答案在跑完报告后才用于评价，绝不作为检查输入。两种路由的全部阶段均计入用量。不要用一次小案例的命中情况冒充整体准确率。
 
 覆盖与语义一致性分别记录。未发现关联不等于确定遗漏，辅助元素不自动算多余，另一张正确图不能消除当前图的实际冲突。`completed` 表示流程完成，不是业务正确性的证明。复杂多图检查仍可能出现 partial，保留有效问题并单列未完成范围。职责分类、语义判断和检索收益仍需人工复核与进一步评估。
 
