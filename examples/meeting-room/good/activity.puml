@@ -1,0 +1,18 @@
+@startuml
+|User|
+start
+:ApplyReservation;
+|System|
+:FinalAvailabilityCheck;
+:WriteReservation;
+if (Approval) then (approved)
+:ApproveReservation;
+else (rejected)
+:ReleaseRejectedSlot;
+endif
+|User|
+:CancelReservation;
+|System|
+:ReleaseCancelledSlot {in:Reservation; out:TimeSlot};
+stop
+@enduml

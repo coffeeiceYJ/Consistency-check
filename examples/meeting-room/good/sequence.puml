@@ -1,0 +1,16 @@
+@startuml
+actor User
+participant System
+database Store
+User -> System : ApplyReservation
+System -> Store : PreliminaryAvailabilityCheck
+critical ConfirmReservation
+System -> Store : FinalAvailabilityCheck
+System -> Store : WriteReservation
+end
+alt approved
+System -> User : ApproveReservation
+else rejected
+System -> Store : ReleaseRejectedSlot
+end
+@enduml

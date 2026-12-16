@@ -1,0 +1,12 @@
+@startuml
+state Available
+state Pending
+state Approved
+state Rejected
+state Cancelled
+[*] --> Available
+Available --> Pending : ApplyReservation
+Pending --> Approved : CrossDepartmentApproval [approved]
+Pending --> Rejected : CrossDepartmentApproval [rejected]
+Cancelled --> Available : ReleaseCancelledSlot
+@enduml

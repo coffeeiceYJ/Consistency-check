@@ -1,0 +1,12 @@
+@startuml
+actor User
+actor DepartmentApprover
+usecase ApplyReservation
+usecase QueryRoom
+usecase CancelReservation
+usecase CrossDepartmentApproval
+User --> ApplyReservation
+User --> QueryRoom
+User --> CancelReservation
+DepartmentApprover --> CrossDepartmentApproval
+@enduml

@@ -1,0 +1,39 @@
+{
+  "name": "会议室预约一致性检查",
+  "requirements": [
+    "../requirements.md"
+  ],
+  "baseline": "../baseline.json",
+  "models": [
+    {
+      "path": "usecase.puml",
+      "model_type": "UseCaseDiagram",
+      "scope_complete": true
+    },
+    {
+      "path": "domain.puml",
+      "model_type": "ClassDiagram",
+      "scope_complete": true
+    },
+    {
+      "path": "sequence.puml",
+      "model_type": "SequenceDiagram",
+      "scope_complete": true
+    },
+    {
+      "path": "activity.puml",
+      "model_type": "ActivityDiagram",
+      "scope_complete": true
+    },
+    {
+      "path": "state.puml",
+      "model_type": "StateMachineDiagram",
+      "scope_complete": true
+    }
+  ],
+  "config": {
+    "top_k": 4,
+    "threshold": 0.1,
+    "closed_vocabulary": true
+  }
+}
