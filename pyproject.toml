@@ -3,14 +3,17 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "software-factory-reqcheck"
-version = "1.0.0"
-description = "Independent requirement and PlantUML consistency checker with LiSSA retrieval"
+name = "requirements-uml-consistency-check"
+version = "0.1.0"
+description = "Versioned requirement baselines and five independent UML consistency checkers"
 requires-python = ">=3.12"
 dependencies = []
 
 [project.scripts]
-reqcheck = "reqcheck.cli:main"
+consistency-check = "consistency_check.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+consistency_check = ["prompts/*.md", "static/*.html", "static/*.css", "static/*.js"]

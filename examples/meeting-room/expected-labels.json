@@ -1,0 +1,13 @@
+{
+  "planted_defects": [
+    "UC-5",
+    "CLASS-ROOM-COUNT",
+    "CLASS-STATUS",
+    "SEQ-FINAL-CHECK",
+    "SEQ-REJECT-RELEASE",
+    "ACT-CANCEL-RELEASE",
+    "ACT-REJECT-BRANCH",
+    "STATE-CANCEL",
+    "STATE-REOPEN"
+  ]
+}

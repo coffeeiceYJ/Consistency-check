@@ -1,0 +1,1019 @@
+{
+  "requirements": [
+    {
+      "id": "R001",
+      "text": "用户可以申请会议室预约。",
+      "original_text": "用户可以申请会议室预约。",
+      "actor": "User",
+      "action": "ApplyReservation",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 1,
+          "end_line": 1,
+          "quote": "1. 用户可以申请会议室预约。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": [
+        {
+          "id": "UC-1",
+          "model_type": "UseCaseDiagram",
+          "rule": "presence",
+          "subject": {
+            "kind": "usecase",
+            "name": "ApplyReservation"
+          },
+          "target": {
+            "kind": "",
+            "name": ""
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 1,
+              "end_line": 1,
+              "quote": "1. 用户可以申请会议室预约。"
+            }
+          ],
+          "review_status": "Confirmed"
+        },
+        {
+          "id": "CLASS-RESERVATION",
+          "model_type": "ClassDiagram",
+          "rule": "presence",
+          "subject": {
+            "kind": "class",
+            "name": "Reservation"
+          },
+          "target": {
+            "kind": "",
+            "name": ""
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 1,
+              "end_line": 1,
+              "quote": "1. 用户可以申请会议室预约。"
+            }
+          ],
+          "review_status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "R002",
+      "text": "用户可以查询会议室。",
+      "original_text": "用户可以查询会议室。",
+      "actor": "User",
+      "action": "QueryRoom",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 2,
+          "end_line": 2,
+          "quote": "2. 用户可以查询会议室。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": [
+        {
+          "id": "UC-2",
+          "model_type": "UseCaseDiagram",
+          "rule": "presence",
+          "subject": {
+            "kind": "usecase",
+            "name": "QueryRoom"
+          },
+          "target": {
+            "kind": "",
+            "name": ""
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 2,
+              "end_line": 2,
+              "quote": "2. 用户可以查询会议室。"
+            }
+          ],
+          "review_status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "R003",
+      "text": "用户可以取消预约。",
+      "original_text": "用户可以取消预约。",
+      "actor": "User",
+      "action": "CancelReservation",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 3,
+          "end_line": 3,
+          "quote": "3. 用户可以取消预约。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": [
+        {
+          "id": "UC-3",
+          "model_type": "UseCaseDiagram",
+          "rule": "presence",
+          "subject": {
+            "kind": "usecase",
+            "name": "CancelReservation"
+          },
+          "target": {
+            "kind": "",
+            "name": ""
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 3,
+              "end_line": 3,
+              "quote": "3. 用户可以取消预约。"
+            }
+          ],
+          "review_status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "R004",
+      "text": "本部门预约直接批准。",
+      "original_text": "本部门预约直接批准。",
+      "actor": "System",
+      "action": "",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 4,
+          "end_line": 4,
+          "quote": "4. 本部门预约直接批准。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": []
+    },
+    {
+      "id": "R005",
+      "text": "跨部门预约需要会议室所属部门审批。",
+      "original_text": "跨部门预约需要会议室所属部门审批。",
+      "actor": "DepartmentApprover",
+      "action": "CrossDepartmentApproval",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 5,
+          "end_line": 5,
+          "quote": "5. 跨部门预约需要会议室所属部门审批。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": [
+        {
+          "id": "UC-5",
+          "model_type": "UseCaseDiagram",
+          "rule": "presence",
+          "subject": {
+            "kind": "usecase",
+            "name": "CrossDepartmentApproval"
+          },
+          "target": {
+            "kind": "",
+            "name": ""
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 5,
+              "end_line": 5,
+              "quote": "5. 跨部门预约需要会议室所属部门审批。"
+            }
+          ],
+          "review_status": "Confirmed"
+        },
+        {
+          "id": "UC-APPROVER",
+          "model_type": "UseCaseDiagram",
+          "rule": "actor",
+          "subject": {
+            "kind": "usecase",
+            "name": "CrossDepartmentApproval"
+          },
+          "target": {
+            "kind": "actor",
+            "name": "DepartmentApprover"
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 5,
+              "end_line": 5,
+              "quote": "5. 跨部门预约需要会议室所属部门审批。"
+            }
+          ],
+          "review_status": "Confirmed"
+        },
+        {
+          "id": "ACT-REJECT-BRANCH",
+          "model_type": "ActivityDiagram",
+          "rule": "guard",
+          "subject": {
+            "kind": "decision",
+            "name": "Approval"
+          },
+          "target": {
+            "kind": "",
+            "name": ""
+          },
+          "value": "rejected",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 5,
+              "end_line": 5,
+              "quote": "5. 跨部门预约需要会议室所属部门审批。"
+            }
+          ],
+          "review_status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "R006",
+      "text": "跨部门申请在审批期间先占用对应时间段。",
+      "original_text": "跨部门申请在审批期间先占用对应时间段。",
+      "actor": "System",
+      "action": "",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 6,
+          "end_line": 6,
+          "quote": "6. 跨部门申请在审批期间先占用对应时间段。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": []
+    },
+    {
+      "id": "R007",
+      "text": "申请被拒绝后，时间段重新开放。",
+      "original_text": "申请被拒绝后，时间段重新开放。",
+      "actor": "System",
+      "action": "ReleaseRejectedSlot",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 7,
+          "end_line": 7,
+          "quote": "7. 申请被拒绝后，时间段重新开放。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": [
+        {
+          "id": "SEQ-REJECT-RELEASE",
+          "model_type": "SequenceDiagram",
+          "rule": "presence",
+          "subject": {
+            "kind": "message",
+            "name": "ReleaseRejectedSlot"
+          },
+          "target": {
+            "kind": "",
+            "name": ""
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 7,
+              "end_line": 7,
+              "quote": "7. 申请被拒绝后，时间段重新开放。"
+            }
+          ],
+          "review_status": "Confirmed"
+        },
+        {
+          "id": "STATE-REOPEN",
+          "model_type": "StateMachineDiagram",
+          "rule": "transition",
+          "subject": {
+            "kind": "state",
+            "name": "Rejected"
+          },
+          "target": {
+            "kind": "state",
+            "name": "Available"
+          },
+          "value": "ReleaseRejectedSlot",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 7,
+              "end_line": 7,
+              "quote": "7. 申请被拒绝后，时间段重新开放。"
+            }
+          ],
+          "review_status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "R008",
+      "text": "用户在会议开始前取消预约，时间段重新开放。",
+      "original_text": "用户在会议开始前取消预约，时间段重新开放。",
+      "actor": "User",
+      "action": "ReleaseCancelledSlot",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 8,
+          "end_line": 8,
+          "quote": "8. 用户在会议开始前取消预约，时间段重新开放。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": [
+        {
+          "id": "ACT-CANCEL-RELEASE",
+          "model_type": "ActivityDiagram",
+          "rule": "presence",
+          "subject": {
+            "kind": "action",
+            "name": "ReleaseCancelledSlot"
+          },
+          "target": {
+            "kind": "",
+            "name": ""
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 8,
+              "end_line": 8,
+              "quote": "8. 用户在会议开始前取消预约，时间段重新开放。"
+            }
+          ],
+          "review_status": "Confirmed"
+        },
+        {
+          "id": "ACT-CANCEL-PATH",
+          "model_type": "ActivityDiagram",
+          "rule": "path",
+          "subject": {
+            "kind": "action",
+            "name": "CancelReservation"
+          },
+          "target": {
+            "kind": "action",
+            "name": "ReleaseCancelledSlot"
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 8,
+              "end_line": 8,
+              "quote": "8. 用户在会议开始前取消预约，时间段重新开放。"
+            }
+          ],
+          "review_status": "Confirmed"
+        },
+        {
+          "id": "STATE-CANCEL",
+          "model_type": "StateMachineDiagram",
+          "rule": "transition",
+          "subject": {
+            "kind": "state",
+            "name": "Approved"
+          },
+          "target": {
+            "kind": "state",
+            "name": "Cancelled"
+          },
+          "value": "CancelReservation",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 8,
+              "end_line": 8,
+              "quote": "8. 用户在会议开始前取消预约，时间段重新开放。"
+            }
+          ],
+          "review_status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "R009",
+      "text": "点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。",
+      "original_text": "点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。",
+      "actor": "System",
+      "action": "FinalAvailabilityCheck",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 9,
+          "end_line": 9,
+          "quote": "9. 点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": [
+        {
+          "id": "SEQ-FINAL-CHECK",
+          "model_type": "SequenceDiagram",
+          "rule": "presence",
+          "subject": {
+            "kind": "message",
+            "name": "FinalAvailabilityCheck"
+          },
+          "target": {
+            "kind": "",
+            "name": ""
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "9. 点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。"
+            }
+          ],
+          "review_status": "Confirmed"
+        },
+        {
+          "id": "SEQ-FINAL-ORDER",
+          "model_type": "SequenceDiagram",
+          "rule": "order",
+          "subject": {
+            "kind": "message",
+            "name": "FinalAvailabilityCheck"
+          },
+          "target": {
+            "kind": "message",
+            "name": "WriteReservation"
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "9. 点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。"
+            }
+          ],
+          "review_status": "Confirmed"
+        },
+        {
+          "id": "SEQ-ATOMIC",
+          "model_type": "SequenceDiagram",
+          "rule": "atomic",
+          "subject": {
+            "kind": "message",
+            "name": "FinalAvailabilityCheck"
+          },
+          "target": {
+            "kind": "message",
+            "name": "WriteReservation"
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "9. 点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。"
+            }
+          ],
+          "review_status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "R010",
+      "text": "每次提交预约时，申请人须且只能选择一间会议室。尚无预约的会议室也可以查询。同一间会议室可在不同的空闲时段接受多次预约。",
+      "original_text": "每次提交预约时，申请人须且只能选择一间会议室。尚无预约的会议室也可以查询。同一间会议室可在不同的空闲时段接受多次预约。",
+      "actor": "System",
+      "action": "",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 10,
+          "end_line": 10,
+          "quote": "10. 每次提交预约时，申请人须且只能选择一间会议室。尚无预约的会议室也可以查询。同一间会议室可在不同的空闲时段接受多次预约。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": [
+        {
+          "id": "CLASS-ROOM-COUNT",
+          "model_type": "ClassDiagram",
+          "rule": "multiplicity",
+          "subject": {
+            "kind": "class",
+            "name": "Reservation"
+          },
+          "target": {
+            "kind": "class",
+            "name": "MeetingRoom"
+          },
+          "value": "1",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 10,
+              "end_line": 10,
+              "quote": "10. 每次提交预约时，申请人须且只能选择一间会议室。尚无预约的会议室也可以查询。同一间会议室可在不同的空闲时段接受多次预约。"
+            }
+          ],
+          "review_status": "Confirmed"
+        },
+        {
+          "id": "CLASS-RESERVATION-COUNT",
+          "model_type": "ClassDiagram",
+          "rule": "multiplicity",
+          "subject": {
+            "kind": "class",
+            "name": "MeetingRoom"
+          },
+          "target": {
+            "kind": "class",
+            "name": "Reservation"
+          },
+          "value": "0..*",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 10,
+              "end_line": 10,
+              "quote": "10. 每次提交预约时，申请人须且只能选择一间会议室。尚无预约的会议室也可以查询。同一间会议室可在不同的空闲时段接受多次预约。"
+            }
+          ],
+          "review_status": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "R011",
+      "text": "系统应记录每次预约的当前处理状态，供申请人查询。申请人应能区分待审批、已批准、已拒绝和已取消的预约。",
+      "original_text": "系统应记录每次预约的当前处理状态，供申请人查询。申请人应能区分待审批、已批准、已拒绝和已取消的预约。",
+      "actor": "System",
+      "action": "",
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "conditions": [],
+      "constraints": [],
+      "source": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 11,
+          "end_line": 11,
+          "quote": "11. 系统应记录每次预约的当前处理状态，供申请人查询。申请人应能区分待审批、已批准、已拒绝和已取消的预约。"
+        }
+      ],
+      "origin": "Explicit",
+      "review_status": "Confirmed",
+      "expectations": [
+        {
+          "id": "CLASS-STATUS",
+          "model_type": "ClassDiagram",
+          "rule": "attribute",
+          "subject": {
+            "kind": "class",
+            "name": "Reservation"
+          },
+          "target": {
+            "kind": "attribute",
+            "name": "status"
+          },
+          "value": "",
+          "context": "",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 11,
+              "end_line": 11,
+              "quote": "11. 系统应记录每次预约的当前处理状态，供申请人查询。申请人应能区分待审批、已批准、已拒绝和已取消的预约。"
+            }
+          ],
+          "review_status": "Confirmed"
+        }
+      ]
+    }
+  ],
+  "business_objects": [
+    {
+      "id": "OBJ-RESERVATION",
+      "name": "Reservation",
+      "attributes": [
+        "status"
+      ],
+      "states": [
+        "Pending",
+        "Approved",
+        "Rejected",
+        "Cancelled"
+      ],
+      "methods": [
+        "CancelReservation"
+      ],
+      "constraints": [],
+      "relationships": [
+        {
+          "target": "MeetingRoom",
+          "relation": "association",
+          "multiplicity": "1",
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 10,
+              "end_line": 10,
+              "quote": "10. 每次提交预约时，申请人须且只能选择一间会议室。尚无预约的会议室也可以查询。同一间会议室可在不同的空闲时段接受多次预约。"
+            }
+          ]
+        }
+      ],
+      "requirement_ids": [
+        "R001",
+        "R002",
+        "R003",
+        "R004",
+        "R005",
+        "R006",
+        "R007",
+        "R008",
+        "R009",
+        "R010",
+        "R011"
+      ],
+      "evidence": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 1,
+          "end_line": 11,
+          "quote": "1. 用户可以申请会议室预约。\n2. 用户可以查询会议室。\n3. 用户可以取消预约。\n4. 本部门预约直接批准。\n5. 跨部门预约需要会议室所属部门审批。\n6. 跨部门申请在审批期间先占用对应时间段。\n7. 申请被拒绝后，时间段重新开放。\n8. 用户在会议开始前取消预约，时间段重新开放。\n9. 点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。\n10. 每次提交预约时，申请人须且只能选择一间会议室。尚无预约的会议室也可以查询。同一间会议室可在不同的空闲时段接受多次预约。\n11. 系统应记录每次预约的当前处理状态，供申请人查询。申请人应能区分待审批、已批准、已拒绝和已取消的预约。"
+        }
+      ],
+      "review_status": "Confirmed"
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "UCS-RESERVE",
+      "intent": "会议室预约、审批及取消",
+      "role": "User",
+      "preconditions": [],
+      "postconditions": [
+        "预约已登记或明确拒绝"
+      ],
+      "basic_flow": [
+        {
+          "id": "STEP-APPLY",
+          "previous_step": "",
+          "actor": "User",
+          "action": "ApplyReservation",
+          "business_objects": [
+            "Reservation",
+            "TimeSlot"
+          ],
+          "to_actor": "System",
+          "postconditions": [],
+          "requirement_ids": [
+            "R001"
+          ],
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 1,
+              "end_line": 1,
+              "quote": "1. 用户可以申请会议室预约。"
+            }
+          ]
+        },
+        {
+          "id": "STEP-FINAL",
+          "previous_step": "STEP-APPLY",
+          "actor": "System",
+          "action": "FinalAvailabilityCheck",
+          "business_objects": [
+            "Reservation",
+            "TimeSlot"
+          ],
+          "to_actor": "System",
+          "postconditions": [],
+          "requirement_ids": [
+            "R009"
+          ],
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "9. 点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。"
+            }
+          ]
+        },
+        {
+          "id": "STEP-WRITE",
+          "previous_step": "STEP-FINAL",
+          "actor": "System",
+          "action": "WriteReservation",
+          "business_objects": [
+            "Reservation",
+            "TimeSlot"
+          ],
+          "to_actor": "System",
+          "postconditions": [],
+          "requirement_ids": [
+            "R009"
+          ],
+          "evidence": [
+            {
+              "document_id": "REQ-DOC-1",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "9. 点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。"
+            }
+          ]
+        }
+      ],
+      "alternative_flows": [
+        {
+          "id": "FLOW-CANCEL",
+          "condition": "会议开始前取消",
+          "steps": [
+            {
+              "id": "STEP-CANCEL",
+              "previous_step": "",
+              "actor": "User",
+              "action": "CancelReservation",
+              "business_objects": [
+                "Reservation",
+                "TimeSlot"
+              ],
+              "to_actor": "System",
+              "postconditions": [],
+              "requirement_ids": [
+                "R003"
+              ],
+              "evidence": [
+                {
+                  "document_id": "REQ-DOC-1",
+                  "start_line": 3,
+                  "end_line": 3,
+                  "quote": "3. 用户可以取消预约。"
+                }
+              ]
+            },
+            {
+              "id": "STEP-RELEASE-CANCEL",
+              "previous_step": "STEP-CANCEL",
+              "actor": "User",
+              "action": "ReleaseCancelledSlot",
+              "business_objects": [
+                "Reservation",
+                "TimeSlot"
+              ],
+              "to_actor": "System",
+              "postconditions": [
+                "时间段重新开放"
+              ],
+              "requirement_ids": [
+                "R008"
+              ],
+              "evidence": [
+                {
+                  "document_id": "REQ-DOC-1",
+                  "start_line": 8,
+                  "end_line": 8,
+                  "quote": "8. 用户在会议开始前取消预约，时间段重新开放。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "exception_flows": [
+        {
+          "id": "FLOW-REJECT",
+          "condition": "跨部门审批拒绝",
+          "steps": [
+            {
+              "id": "STEP-APPROVE",
+              "previous_step": "",
+              "actor": "DepartmentApprover",
+              "action": "CrossDepartmentApproval",
+              "business_objects": [
+                "Reservation",
+                "TimeSlot"
+              ],
+              "to_actor": "System",
+              "postconditions": [],
+              "requirement_ids": [
+                "R005"
+              ],
+              "evidence": [
+                {
+                  "document_id": "REQ-DOC-1",
+                  "start_line": 5,
+                  "end_line": 5,
+                  "quote": "5. 跨部门预约需要会议室所属部门审批。"
+                }
+              ]
+            },
+            {
+              "id": "STEP-RELEASE-REJECT",
+              "previous_step": "STEP-APPROVE",
+              "actor": "System",
+              "action": "ReleaseRejectedSlot",
+              "business_objects": [
+                "Reservation",
+                "TimeSlot"
+              ],
+              "to_actor": "System",
+              "postconditions": [
+                "时间段重新开放"
+              ],
+              "requirement_ids": [
+                "R007"
+              ],
+              "evidence": [
+                {
+                  "document_id": "REQ-DOC-1",
+                  "start_line": 7,
+                  "end_line": 7,
+                  "quote": "7. 申请被拒绝后，时间段重新开放。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "business_objects": [
+        "Reservation",
+        "MeetingRoom",
+        "TimeSlot"
+      ],
+      "requirement_ids": [
+        "R001",
+        "R002",
+        "R003",
+        "R004",
+        "R005",
+        "R006",
+        "R007",
+        "R008",
+        "R009",
+        "R010",
+        "R011"
+      ],
+      "evidence": [
+        {
+          "document_id": "REQ-DOC-1",
+          "start_line": 1,
+          "end_line": 11,
+          "quote": "1. 用户可以申请会议室预约。\n2. 用户可以查询会议室。\n3. 用户可以取消预约。\n4. 本部门预约直接批准。\n5. 跨部门预约需要会议室所属部门审批。\n6. 跨部门申请在审批期间先占用对应时间段。\n7. 申请被拒绝后，时间段重新开放。\n8. 用户在会议开始前取消预约，时间段重新开放。\n9. 点击确认预约时，系统需要再次检查时间段是否可用，并将最终检查与预约写入作为一个原子操作。\n10. 每次提交预约时，申请人须且只能选择一间会议室。尚无预约的会议室也可以查询。同一间会议室可在不同的空闲时段接受多次预约。\n11. 系统应记录每次预约的当前处理状态，供申请人查询。申请人应能区分待审批、已批准、已拒绝和已取消的预约。"
+        }
+      ],
+      "review_status": "Confirmed"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+@startuml
+class Reservation {
+  status : ReservationStatus
+}
+class MeetingRoom
+Reservation "0..*" -- "1" MeetingRoom
+@enduml

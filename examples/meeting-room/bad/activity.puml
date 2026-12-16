@@ -1,0 +1,15 @@
+@startuml
+|User|
+start
+:ApplyReservation;
+|System|
+:FinalAvailabilityCheck;
+:WriteReservation;
+if (Approval) then (approved)
+:ApproveReservation;
+endif
+|User|
+:CancelReservation;
+|System|
+stop
+@enduml
